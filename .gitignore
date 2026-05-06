@@ -1,0 +1,18 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+
+# Local virtual environments
+.venv/
+venv/
+
+# Editor/OS temporary files
+*.swp
+*.swo
+*~
+
+# LibreOffice temp/lock artifacts
+.~lock.*
+
+# Local office document artifacts not part of project
+*.odt
